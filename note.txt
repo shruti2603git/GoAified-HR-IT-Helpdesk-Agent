@@ -1,0 +1,3 @@
+Start: docker compose up
+Stop (keeps DB & tickets): docker compose down (avoid -v unless you want to reset the database)
+You only need --build when you edit code: docker compose up --build
